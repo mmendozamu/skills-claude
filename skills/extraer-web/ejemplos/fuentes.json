@@ -1,0 +1,20 @@
+{
+  "fuentes": [
+    {
+      "nombre": "Ofertas UCSC",
+      "tipo": "html",
+      "url": "https://ucsc.cl/ofertas-laborales/",
+      "item": "li.ucsc_job_offer",
+      "campos": {"titulo": "h2", "url": "h2 a@href", "cierre": {"css": ".ucsc-job-offer__closing-date-block", "patron": "Cierre:\\s*(.+)"}},
+      "fijos": {"comuna": "Concepción"},
+      "puede_estar_vacia": true
+    },
+    {
+      "nombre": "Empleos con propósito",
+      "tipo": "json",
+      "url": "https://www.empleosconproposito.cl/",
+      "dentro_de": "script#datos",
+      "campos": {"titulo": "t", "url": "u", "entidad": "o", "region": "g", "comuna": "c", "cierre": "f"}
+    }
+  ]
+}

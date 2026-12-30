@@ -1,6 +1,6 @@
 # Skills para Claude, en español
 
-Dieciocho skills que uso para vender, formular proyectos, preparar talleres y mostrar lo que construyo. Están escritas en español de Chile y ninguna trae datos personales ni de clientes.
+Diecinueve skills que uso para vender, formular proyectos, preparar talleres y mostrar lo que construyo. Están escritas en español de Chile y ninguna trae datos personales ni de clientes.
 
 Una skill es una carpeta con instrucciones: le enseña a Claude a hacer un trabajo de una forma determinada.
 
@@ -34,6 +34,7 @@ Antes de instalar una skill de cualquier autor, lee su `SKILL.md` y sus scripts.
 
 | Skill | Para qué sirve | Descargar |
 |---|---|---|
+| [`extraer-web`](skills/extraer-web/SKILL.md) | Saca datos de páginas web a una tabla o vigila un sitio y avisa si hay novedades | [.skill](paquetes/extraer-web.skill) |
 | [`bitacora-reuniones`](skills/bitacora-reuniones/SKILL.md) | Convierte minutas y transcripciones en una bitácora con agenda, tareas y riesgos | [.skill](paquetes/bitacora-reuniones.skill) |
 | [`resumen-ejecutivo`](skills/resumen-ejecutivo/SKILL.md) | Resume documentos y reuniones con acuerdos y acciones | [.skill](paquetes/resumen-ejecutivo.skill) |
 | [`auditoria-calidad`](skills/auditoria-calidad/SKILL.md) | Revisa cifras, coherencia y riesgos antes de enviar un documento | [.skill](paquetes/auditoria-calidad.skill) |
