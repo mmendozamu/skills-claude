@@ -1,0 +1,11 @@
+{
+  "fuente": "mi-grabacion.mp4",
+  "marca": {"fondo": "#14263f", "acento": "#dda538", "pie": "mipagina.cl"},
+  "gif": true,
+  "escenas": [
+    {"de": 4, "a": 8, "texto": "Abres el panel y ves tu día."},
+    {"de": 21, "a": 26, "recorte": [200, 180, 1190, 669], "texto": "Eliges un servicio del catálogo."},
+    {"de": 40, "a": 44.5, "tapar": [[600, 280, 900, 170]], "texto": "Y la cotización queda lista."}
+  ],
+  "cierre": {"titulo": "Mi sistema", "frase": "Para qué sirve, en una frase."}
+}

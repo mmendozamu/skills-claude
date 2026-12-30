@@ -1,0 +1,423 @@
+{
+ "version": "1.0+es",
+ "note": "21 hook formulas for YouTube. A YouTube hook is the first 15 seconds and it does three jobs: confirm the click the title promised, raise a question the viewer cannot close, and prove the payoff exists. A hook that only does the third is a summary and it leaks. Every formula here carries the shape, a worked example, the failure mode, and the patterns hookscore.py classifies transcribed speech against.",
+ "rules": [
+  "Confirm the title in the first sentence. A hook that ignores its own title is why people leave at 0:08.",
+  "One idea. A hook carrying two promises keeps neither.",
+  "Specific beats big. '400 to 200,000 in seven months' outperforms 'massive growth'.",
+  "Show the artifact inside 20 seconds if you promised one.",
+  "Never open with who you are. The subscribe pitch has not been earned yet."
+ ],
+ "hooks": [
+  {
+   "id": "the-statistic",
+   "name": "The Statistic",
+   "shape": "A number the viewer did not know, stated flat, then the consequence.",
+   "example": "97% of the people who start a channel quit before video 30. Here is what the other 3% do differently.",
+   "fails_when": "Dies if the number is vague or unverifiable. Say the source out loud.",
+   "match": [
+    "\\b\\d+(\\.\\d+)?\\s?%",
+    "\\b\\d+ (out of|in) \\d+\\b",
+    "\\b\\d{2,}(,\\d{3})+\\b"
+   ],
+   "nombre_es": "La Estadística",
+   "match_es": [
+    "\\b\\d+([.,]\\d+)?\\s?%",
+    "\\b\\d+ de cada \\d+\\b",
+    "\\b\\d{1,3}(\\.\\d{3})+\\b",
+    "\\bel (cien|ciento) por ciento\\b"
+   ],
+   "ejemplo_es": "El 100% de los docentes quería formarse y ninguno prototipaba. ¿Por qué?"
+  },
+  {
+   "id": "someone-elses-result",
+   "name": "Someone Else's Result",
+   "shape": "A named person's outcome, then the mechanism.",
+   "example": "This channel went from 400 subscribers to 200,000 in seven months on one format. I mapped it.",
+   "fails_when": "Do not invent the number. If you cannot name the channel, use a different formula.",
+   "match": [
+    "\\bthis (channel|guy|creator|account)\\b",
+    "\\bwent from .* to\\b",
+    "\\bin (a|one|two|three|\\d+) (week|month|year)s?\\b"
+   ],
+   "nombre_es": "El Resultado de Otro",
+   "match_es": [
+    "\\best(a|e) (pyme|emprendedora?|empresa|canal)\\b",
+    "\\bpas(ó|aron) de .* a\\b",
+    "\\ben (una|un|dos|tres|\\d+) (semana|mes|año)s?\\b"
+   ],
+   "ejemplo_es": "Esta PYME de Coronel pasó de vender en ferias a exportar en dos años."
+  },
+  {
+   "id": "the-mistake",
+   "name": "The Mistake",
+   "shape": "Name the error the viewer is probably making right now.",
+   "example": "Your first 30 seconds are why nobody finishes your videos. It is not the topic.",
+   "fails_when": "Only works if the mistake is common and the viewer can check it in one second.",
+   "match": [
+    "\\byou('re| are) (probably |still )?(doing|making)\\b",
+    "\\bthe (mistake|reason) (everyone|most people|nobody)\\b",
+    "\\bstop (doing )?\\b"
+   ],
+   "nombre_es": "El Error",
+   "match_es": [
+    "\\b(el|un) error\\b",
+    "\\best(á|as|ás) (haciendo|cometiendo)\\b",
+    "\\bdeja de\\b",
+    "\\bequivoca"
+   ],
+   "ejemplo_es": "El error más común al innovar: gastar en la solución antes de entender el problema."
+  },
+  {
+   "id": "contrarian-flip",
+   "name": "Contrarian Flip",
+   "shape": "State the accepted advice, then reject it.",
+   "example": "Everyone says post daily. I posted once a week for a year and tripled the channel.",
+   "fails_when": "Needs evidence in the next 15 seconds or it reads as contrarian for its own sake.",
+   "match": [
+    "\\beveryone (says|thinks|tells you)\\b",
+    "\\bis (actually )?wrong\\b",
+    "\\bnobody (tells|talks about)\\b"
+   ],
+   "nombre_es": "El Giro Contrario",
+   "match_es": [
+    "\\btodos (dicen|creen|piensan)\\b",
+    "\\bno es\\b.{1,40}(\\bes\\b|\\bsino\\b)",
+    "\\bnadie (te )?(dice|cuenta|habla)\\b",
+    "\\b(está|estás) equivocad"
+   ],
+   "ejemplo_es": "Innovar no es inventar. Es poner en práctica."
+  },
+  {
+   "id": "the-reveal",
+   "name": "The Reveal",
+   "shape": "Promise a specific thing will be shown, then show it.",
+   "example": "I am going to show you the exact prompt, on screen, that wrote this video.",
+   "fails_when": "You have to actually show it, early. A reveal at 8:00 is a retention cliff at 1:00.",
+   "match": [
+    "\\bI('m| am) going to show you\\b",
+    "\\bhere('s| is) (the|exactly)\\b",
+    "\\bon screen\\b"
+   ],
+   "nombre_es": "La Revelación",
+   "match_es": [
+    "\\bte voy a mostrar\\b",
+    "\\b(aquí|acá) (está|tienes)\\b",
+    "\\ben pantalla\\b",
+    "\\bmira (esto|cómo)\\b"
+   ],
+   "ejemplo_es": "Te voy a mostrar la pregunta que uso antes de cualquier proyecto."
+  },
+  {
+   "id": "the-superlative",
+   "name": "The Superlative",
+   "shape": "The single best/worst/fastest of a category.",
+   "example": "This is the fastest way to turn one long video into thirty Shorts.",
+   "fails_when": "Superlatives are cheap. Earn it by naming what it beat.",
+   "match": [
+    "\\bthe (best|worst|fastest|easiest|only)\\b",
+    "\\bnumber one\\b"
+   ],
+   "nombre_es": "El Superlativo",
+   "match_es": [
+    "\\b(lo|la|el) (mejor|peor|más rápido|más fácil|único)\\b",
+    "\\bnúmero uno\\b"
+   ],
+   "ejemplo_es": "La única pregunta que necesitas antes de postular a un fondo."
+  },
+  {
+   "id": "the-clock",
+   "name": "The Clock",
+   "shape": "Bound the payoff in time.",
+   "example": "In the next six minutes you will have a working title, thumbnail and script for your next video.",
+   "fails_when": "The clock has to be true. Overrun it and the next video's hook is not believed.",
+   "match": [
+    "\\bin (the next )?\\d+ (seconds|minutes|hours)\\b",
+    "\\bby the end of this video\\b",
+    "\\bunder \\d+\\b"
+   ],
+   "nombre_es": "El Reloj",
+   "match_es": [
+    "\\ben (los próximos )?\\d+ (segundos|minutos|horas)\\b",
+    "\\bal final de este video\\b",
+    "\\ben menos de \\d+\\b"
+   ],
+   "ejemplo_es": "En 40 segundos vas a saber si tu idea está lista para probarse."
+  },
+  {
+   "id": "i-tried-it",
+   "name": "I Tried It",
+   "shape": "First-person experiment with a stated cost.",
+   "example": "I let an AI run my channel for 30 days. I did not touch the uploads.",
+   "fails_when": "Needs a real cost - time, money, risk - or there is no stake.",
+   "match": [
+    "\\bI (tried|spent|tested|let|gave)\\b",
+    "\\bfor \\d+ (days|weeks|months)\\b",
+    "\\bso you don'?t have to\\b"
+   ],
+   "nombre_es": "Lo Probé",
+   "match_es": [
+    "\\b(probé|pasé|testeé|intenté|apliqué)\\b",
+    "\\bdurante \\d+ (días|semanas|meses)\\b",
+    "\\bpara que (tú )?no tengas que\\b"
+   ],
+   "ejemplo_es": "Apliqué este método con 30 PYMES. Esto es lo que aprendí."
+  },
+  {
+   "id": "the-question",
+   "name": "The Question",
+   "shape": "Ask the exact question the viewer typed into search.",
+   "example": "Why do your videos die at 30 seconds when the topic is fine?",
+   "fails_when": "Must be the viewer's question, not yours. Pull it from your own comments.",
+   "match": [
+    "^(why|how|what|when|should|can|do|does|is)\\b",
+    "\\?\\s*$"
+   ],
+   "nombre_es": "La Pregunta",
+   "match_es": [
+    "^¿",
+    "\\?\\s*$",
+    "^(por qué|cómo|qué|cuándo|y si)\\b"
+   ],
+   "ejemplo_es": "¿Y si lo que le falta a tu negocio no es una idea nueva, sino probar la que ya tienes?"
+  },
+  {
+   "id": "the-before-after",
+   "name": "Before and After",
+   "shape": "Two states, one cut between them.",
+   "example": "This was my thumbnail. This is my thumbnail now. Same video, four times the click-through.",
+   "fails_when": "Only works with a visual. Do not use it on a talking-head-only video.",
+   "match": [
+    "\\bbefore\\b.*\\bafter\\b",
+    "\\bthis was\\b.*\\bthis is\\b",
+    "\\bused to\\b"
+   ],
+   "nombre_es": "Antes y Después",
+   "match_es": [
+    "\\bantes\\b.*\\bahora\\b",
+    "\\bantes\\b.*\\bdespués\\b",
+    "\\bsolía\\b"
+   ],
+   "ejemplo_es": "Antes planificaba un año. Ahora pruebo en una semana."
+  },
+  {
+   "id": "the-teardown",
+   "name": "The Teardown",
+   "shape": "Take a real thing apart in public.",
+   "example": "I pulled the nine most-viewed AI videos of the month and broke down what the titles share.",
+   "fails_when": "Name what you pulled and how many. A teardown of one example is an anecdote.",
+   "match": [
+    "\\b(broke|break|breaking) (it )?down\\b",
+    "\\bteardown\\b",
+    "\\banalys(ed|ed|is|e)\\b",
+    "\\bI pulled\\b"
+   ],
+   "nombre_es": "El Desarme",
+   "match_es": [
+    "\\b(desarm|analic|desglos)",
+    "\\bpaso a paso\\b",
+    "\\brevisé\\b"
+   ],
+   "ejemplo_es": "Desarmé el proyecto que ganó el fondo para ver por qué ganó."
+  },
+  {
+   "id": "the-stack",
+   "name": "The Stack",
+   "shape": "Two named tools combined into one outcome.",
+   "example": "Claude plus your YouTube Studio export gives you next week's upload schedule in one prompt.",
+   "fails_when": "Both tools must be nameable and the outcome must need both.",
+   "match": [
+    "\\b\\w+ (plus|\\+) \\w+\\b",
+    "\\bcombine\\b",
+    "\\btogether\\b"
+   ],
+   "nombre_es": "La Combinación",
+   "match_es": [
+    "\\b\\w+ (más|\\+) \\w+\\b",
+    "\\bcombina(r|ndo)?\\b",
+    "\\bjunt(o|os|as)\\b"
+   ],
+   "ejemplo_es": "Design Thinking más Lean Startup: la combinación que usan los equipos que aprenden rápido."
+  },
+  {
+   "id": "the-warning",
+   "name": "The Warning",
+   "shape": "A cost the viewer is about to pay.",
+   "example": "Do not upload another video until you check this one setting.",
+   "fails_when": "If the cost is small the hook is a lie. Reserve it.",
+   "match": [
+    "\\bdo not\\b",
+    "\\bdon'?t (upload|post|publish|start)\\b",
+    "\\bbefore you\\b",
+    "\\bstop\\b"
+   ],
+   "nombre_es": "La Advertencia",
+   "match_es": [
+    "\\bno (postules|lances|inviertas|publiques|empieces)\\b",
+    "\\bantes de (que )?(postular|lanzar|invertir)\\b",
+    "\\bojo\\b",
+    "\\bcuidado\\b"
+   ],
+   "ejemplo_es": "No postules a un fondo sin hacer antes esta prueba."
+  },
+  {
+   "id": "the-list",
+   "name": "The List",
+   "shape": "A counted set, with the count in the first line.",
+   "example": "Seven things I would do differently if I started a channel in 2026.",
+   "fails_when": "The count must be exact and every item must be different in kind.",
+   "match": [
+    "^\\d+ \\w+",
+    "\\b(here are|these are) \\d+\\b"
+   ],
+   "nombre_es": "La Lista",
+   "match_es": [
+    "^\\d+ \\w+",
+    "\\b(aquí|estos|estas) (van |son )?\\d+\\b",
+    "\\b(tres|cinco|siete) (pasos|claves|errores|preguntas)\\b"
+   ],
+   "ejemplo_es": "3 pasos para probar una idea en tu PYME esta semana."
+  },
+  {
+   "id": "the-receipt",
+   "name": "The Receipt",
+   "shape": "Show the artifact first, explain second.",
+   "example": "This is the analytics page. This video did 40% of the channel's watch time. Here is why.",
+   "fails_when": "Requires a real screenshot. A described receipt is not a receipt.",
+   "match": [
+    "\\bthis is (the|my)\\b",
+    "\\bscreenshot\\b",
+    "\\bproof\\b",
+    "\\breceipts?\\b"
+   ],
+   "nombre_es": "La Prueba",
+   "match_es": [
+    "\\beste es (el|mi)\\b",
+    "\\bcaptura\\b",
+    "\\bprueba\\b",
+    "\\bevidencia\\b"
+   ],
+   "ejemplo_es": "Este es el formulario real con el que postulé. Míralo."
+  },
+  {
+   "id": "the-insider",
+   "name": "The Insider",
+   "shape": "Information from inside a system.",
+   "example": "YouTube tells you which videos are underperforming. Almost nobody opens the report.",
+   "fails_when": "Do not claim insider access you do not have.",
+   "match": [
+    "\\b(nobody|almost nobody|most people) (knows?|opens?|uses?)\\b",
+    "\\bhidden\\b",
+    "\\bburied\\b"
+   ],
+   "nombre_es": "El Dato Interno",
+   "match_es": [
+    "\\b(nadie|casi nadie|pocos) (sabe|conoce|usa|lee)\\b",
+    "\\boculto\\b",
+    "\\bletra chica\\b"
+   ],
+   "ejemplo_es": "Casi nadie lee esta parte de las bases, y ahí se pierden puntos."
+  },
+  {
+   "id": "the-impossible",
+   "name": "The Impossible Claim",
+   "shape": "State something that sounds untrue, then prove it.",
+   "example": "You can write, title, thumbnail and schedule a week of videos without opening a single editor.",
+   "fails_when": "The proof has to start within 20 seconds or it reads as clickbait.",
+   "match": [
+    "\\bwithout\\b",
+    "\\bnever\\b",
+    "\\bin one\\b",
+    "\\bzero\\b"
+   ],
+   "nombre_es": "Lo Imposible",
+   "match_es": [
+    "\\bsin (presupuesto|plata|dinero|experiencia|equipo)\\b",
+    "\\bnunca\\b",
+    "\\bcero\\b"
+   ],
+   "ejemplo_es": "Puedes innovar sin presupuesto. Así."
+  },
+  {
+   "id": "the-comparison",
+   "name": "The Comparison",
+   "shape": "Two named options, one winner.",
+   "example": "I wrote the same video three ways. One of them held 62% and the other two did not.",
+   "fails_when": "Say the losing option out loud. A comparison with no loser is an advert.",
+   "match": [
+    "\\bvs\\.?\\b",
+    "\\bversus\\b",
+    "\\bwhich (one )?(is|wins)\\b",
+    "\\bsame .* (three|two) ways\\b"
+   ],
+   "nombre_es": "La Comparación",
+   "match_es": [
+    "\\bvs\\.?\\b",
+    "\\bversus\\b",
+    "\\bcuál (es mejor|gana|conviene)\\b",
+    "\\bo\\b.*\\?"
+   ],
+   "ejemplo_es": "¿Corfo o Sercotec? Cuál conviene según tu etapa."
+  },
+  {
+   "id": "the-origin",
+   "name": "The Origin",
+   "shape": "Where a result actually came from.",
+   "example": "Every video on this channel starts in the same 12-line file. Here it is.",
+   "fails_when": "Works once per channel. It is a reveal about you, and you only have one.",
+   "match": [
+    "\\bevery (video|post) .* starts\\b",
+    "\\bit all (starts|started)\\b",
+    "\\bthe (real )?reason\\b"
+   ],
+   "nombre_es": "El Origen",
+   "match_es": [
+    "\\btodo (empezó|parte|partió)\\b",
+    "\\bla (verdadera )?razón\\b",
+    "\\bde dónde viene\\b"
+   ],
+   "ejemplo_es": "La palabra ágil viene de 17 programadores en 2001."
+  },
+  {
+   "id": "the-deadline",
+   "name": "The Deadline",
+   "shape": "Something is changing on a date.",
+   "example": "The old description format stops mattering this month. Here is what replaces it.",
+   "fails_when": "Only use with a real, checkable date. This is the fastest formula to lose trust with.",
+   "match": [
+    "\\b(this|next) (week|month|year)\\b",
+    "\\bis changing\\b",
+    "\\bno longer\\b",
+    "\\bas of\\b"
+   ],
+   "nombre_es": "El Plazo",
+   "match_es": [
+    "\\b(esta|la próxima) (semana|convocatoria)\\b",
+    "\\b(este|el próximo) (mes|año)\\b",
+    "\\b(está cambiando|ya no)\\b",
+    "\\bcierra\\b"
+   ],
+   "ejemplo_es": "La convocatoria cierra este mes y esto cambió en las bases."
+  },
+  {
+   "id": "the-direct-address",
+   "name": "The Direct Address",
+   "shape": "Name the exact viewer in the first six words.",
+   "example": "If you have under a thousand subscribers, this is the only video you need this week.",
+   "fails_when": "Narrow beats broad. 'If you make videos' addresses nobody.",
+   "match": [
+    "^if you\\b",
+    "\\bfor (anyone|everyone|people) who\\b",
+    "\\byou specifically\\b"
+   ],
+   "nombre_es": "Te Hablo a Ti",
+   "match_es": [
+    "^si (tú )?(tienes|eres|estás)\\b",
+    "\\bpara (quien|quienes|todos los que)\\b",
+    "\\btú que\\b"
+   ],
+   "ejemplo_es": "Si tienes una PYME y crees que innovar es para empresas grandes, esto es para ti."
+  }
+ ],
+ "nota_es": "Cada fórmula trae nombre_es, match_es y ejemplo_es. hookscore.py y swipe.py usan match_es cuando el texto está en español. Los ejemplos son ilustrativos: sus cifras y casos NO son hechos y nunca deben copiarse a un guion sin un dato real del creador."
+}

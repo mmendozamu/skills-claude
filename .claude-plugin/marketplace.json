@@ -1,0 +1,14 @@
+{
+  "name": "skills-claude",
+  "owner": {
+    "name": "Marcelo Mendoza",
+    "url": "https://mmendozamu.github.io/"
+  },
+  "plugins": [
+    {
+      "name": "skills-marcelo",
+      "source": "./",
+      "description": "Dieciocho skills en español para negocios, proyectos y contenido."
+    }
+  ]
+}

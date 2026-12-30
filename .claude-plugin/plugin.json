@@ -1,0 +1,11 @@
+{
+  "name": "skills-marcelo",
+  "version": "1.0.0",
+  "description": "Skills en español para vender, formular proyectos, preparar talleres y mostrar lo que construyes.",
+  "author": {
+    "name": "Marcelo Mendoza",
+    "url": "https://mmendozamu.github.io/"
+  },
+  "homepage": "https://github.com/mmendozamu/skills-claude",
+  "license": "CC-BY-NC-4.0"
+}
