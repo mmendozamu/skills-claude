@@ -39,6 +39,7 @@ Dos o tres fuentes recientes: qué programa está ejecutando, qué problema inte
 
 ## 4. Adaptar el CV
 
+- Parte del CV maestro, que reúne toda la experiencia, y crea una versión por oferta en su propia carpeta. El maestro no se envía ni se recorta. Lo que aparezca de nuevo se suma primero ahí.
 - Dos páginas, tres solo si el cargo pide trayectoria larga. Una columna, sin tablas, íconos ni gráficos, para que los sistemas lo lean.
 - El perfil responde en cuatro líneas por qué esta persona para este cargo.
 - Ordena la experiencia según las funciones del aviso, con sus mismas palabras cuando sean verdad.
@@ -90,4 +91,4 @@ Después de cada proceso:
 
 ## Entrega
 
-Veredicto, CV adaptado, carta, lista de lo que falta con fechas y preparación de entrevista. El CV va en un documento aparte, limpio y listo para PDF. Cierra con lo que la persona debe confirmar.
+Veredicto, CV adaptado, carta, lista de lo que falta con fechas y preparación de entrevista. El CV va en un documento aparte, en dos formatos con el mismo texto: con el diseño de la persona, para enviar por correo o en PDF, y simple, para portales que copian los datos al formulario. Los dos en una columna y sin cuadros de texto. Cierra con lo que la persona debe confirmar.
