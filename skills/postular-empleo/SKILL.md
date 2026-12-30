@@ -44,6 +44,10 @@ Dos o tres fuentes recientes: qué programa está ejecutando, qué problema inte
 - Ordena la experiencia según las funciones del aviso, con sus mismas palabras cuando sean verdad.
 - Cada logro: qué hizo, con quién y qué cambió. Una cifra solo si tiene respaldo.
 - Agrupa o quita lo que no ayuda, sin esconder vacíos que después pregunten.
+- Marca en el aviso el título, los destacados y las palabras que se repiten. Llevan prioridad en el perfil, en las competencias y en la experiencia, siempre que sean verdad.
+- Usa títulos de sección comunes: Perfil profesional, Competencias clave, Experiencia profesional, Formación académica. Cada experiencia parte con cargo, institución y fechas en una línea.
+- Antes de entregar, extrae el texto del PDF y comprueba tres cosas: que se lea en orden, que aparezcan los datos de contacto y qué palabras del aviso faltan. Si falta una que es verdad, agrégala. Si no lo es, dilo y pregunta.
+- No prometas pasar todos los filtros: muchos portales filtran por el perfil y las preguntas del formulario, así que complétalos con el mismo cuidado.
 - Certificaciones vencidas, fuera. Las referencias se incluyen si las piden y ellas ya aceptaron.
 
 ## 5. Escribir la carta o presentación
@@ -66,6 +70,7 @@ Entrega una tabla de tres columnas: duda, qué la cierra y dónde va (CV, carta,
 - Para cada pregunta: respuesta directa, ejemplo y resultado. Respeta el largo máximo.
 - En pretensión de renta, averigua la escala pública o el mercado y propone un rango líquido o bruto, según lo que pidan. La persona decide.
 - Nombra los archivos con cargo y nombre. Une los PDF si piden uno solo y ábrelos antes de subirlos.
+- Si el aviso da además un correo, prepara también ese envío: asunto con el cargo y su código tal como aparecen, saludo a la persona si figura, cinco o seis líneas con las dos pruebas más fuertes y los mismos adjuntos. Comprueba que el dominio sea de la institución y envíalo solo con el sí de la persona.
 - En el sector público revisa las bases: suelen descartar por un documento faltante.
 - Envía al menos dos días antes del cierre y guarda el comprobante.
 
