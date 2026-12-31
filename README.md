@@ -1,6 +1,6 @@
 # Skills para Claude, en español
 
-Veinte skills que uso para vender, formular proyectos, preparar talleres y mostrar lo que construyo. Están escritas en español de Chile y ninguna trae datos personales ni de clientes.
+Veintiuna skills que uso para vender, formular proyectos, preparar talleres y mostrar lo que construyo. Están escritas en español de Chile y ninguna trae datos personales ni de clientes.
 
 Una skill es una carpeta con instrucciones: le enseña a Claude a hacer un trabajo de una forma determinada.
 
@@ -26,6 +26,7 @@ Antes de instalar una skill de cualquier autor, lee su `SKILL.md` y sus scripts.
 | Skill | Para qué sirve | Descargar |
 |---|---|---|
 | [`grabar-demo`](skills/grabar-demo/SKILL.md) | Graba una app funcionando o edita una grabación de pantalla, con textos y datos privados tapados | [.skill](paquetes/grabar-demo.skill) |
+| [`guia-visual`](skills/guia-visual/SKILL.md) | Ejecuta una tarea paso a paso, marca en pantalla qué hacer y entrega video y guía web | [.skill](paquetes/guia-visual.skill) |
 | [`publicar-proyecto`](skills/publicar-proyecto/SKILL.md) | Lleva un proyecto a GitHub con seguridad, capturas, video y SEO | [.skill](paquetes/publicar-proyecto.skill) |
 | [`trazo-vivo`](skills/trazo-vivo/SKILL.md) | Convierte un dibujo hecho a mano en cuento ilustrado y corto animado | [.skill](paquetes/trazo-vivo.skill) |
 | [`youtube-agent`](skills/youtube-agent/SKILL.md) | Guiones, miniaturas, Shorts, SEO y retención para YouTube e Instagram. Adaptación al español de un proyecto de Jake Schincariol | [.skill](paquetes/youtube-agent.skill) |

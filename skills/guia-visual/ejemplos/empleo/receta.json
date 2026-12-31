@@ -1,0 +1,21 @@
+{
+  "titulo": "De una lista de ofertas a una postulación lista",
+  "frase": "Demostración con un portal, una persona y empresas inventadas.",
+  "aviso": "Demostración con datos inventados. Ninguna empresa ni persona de estas pantallas es real.",
+  "marca": {"fondo": "#14263f", "acento": "#dda538", "pie": ""},
+  "carpeta": "sitio",
+  "cierre": {"titulo": "Tú decides, la guía ejecuta", "frase": "Las claves y el envío final siempre quedan en tus manos."},
+  "pasos": [
+    {"oculto": true, "programa": ["{python}", "crear_sitio.py", "{sitio}"]},
+    {"texto": "Mira la página y encuentra cómo está ordenada.", "programa": ["{python}", "extractor.py", "descubrir", "{sitio}/index.html"], "muestra": "python extractor.py descubrir portal-de-ejemplo", "contiene": "li.oferta", "lineas": 18, "nota": "El extractor busca primero canales RSS y datos ordenados. Si no hay, propone los bloques que se repiten."},
+    {"oculto": true, "programa": ["{python}", "extractor.py", "leer", "fuentes.json", "--salida", "salida/ofertas.csv"]},
+    {"texto": "Pasa las ofertas a una tabla.", "tabla": "salida/ofertas.csv", "columnas": ["titulo", "institucion", "comuna", "cierre"], "nota": "Queda un archivo CSV que se abre en Excel."},
+    {"texto": "Elige las que calzan y arma la carta y el tablero.", "programa": ["{python}", "preparar.py"], "muestra": "python preparar.py", "contiene": "Listo"},
+    {"texto": "Revisa la carta y guárdala en PDF.", "abre": "{sitio}/carta.html", "acciones": [["pdf", "salida/carta.pdf"]], "senala": "ul", "nota": "Todo sale del archivo de perfil: si cambias un dato ahí, cambia en cada carta."},
+    {"texto": "Abre la oferta elegida.", "abre": "{sitio}/index.html", "acciones": [["toca", "li.oferta a"], ["toca", "#postular"]], "comprueba": "#clave", "mira": 0.4},
+    {"texto": "La clave la escribes tú.", "decide": "Escribe tu clave y entra. La guía nunca la pide, la ve ni la guarda.", "senala": "#clave", "demo": [["toca", "#entrar"]]},
+    {"texto": "Completa el formulario con tus datos.", "acciones": [["escribe", "#nombre", "Camila Ejemplo"], ["escribe", "#correo", "camila@example.com"], ["elige", "#disponibilidad", "Inmediata"], ["adjunta", "#carta", "salida/carta.pdf"], ["escribe", "#experiencia", "Dicté 12 talleres prácticos y acompañé a 80 emprendedores con guías que usaron en su propio negocio."]], "senala": "#experiencia"},
+    {"texto": "Antes de enviar, decides tú.", "decide": "Lee cada respuesta. Si todo es verdad, marca la declaración y envía.", "senala": "#enviar", "demo": [["marca", "#declaro"], ["toca", "#enviar"]], "comprueba": "text=Recibimos tu postulación"},
+    {"texto": "Anota el envío en tu tablero.", "abre": "{sitio}/seguimiento.html", "acciones": [["elige", "#e1", "Enviada"]], "senala": "#r", "comprueba": "text=1 de"}
+  ]
+}
